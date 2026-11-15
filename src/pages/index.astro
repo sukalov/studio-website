@@ -163,11 +163,21 @@ import Layout from '../layouts/Layout.astro';
 					<span class="event-meta">900 рублей</span>
 				</div>
 				<div
-					class="event-item event-item--afisha event-item--plain"
-					style="--event-poster: url('/event-cinema.jpg')"
+					class="event-item event-item--afisha"
+					style="--event-poster: url('/event-zhivoe-kino.jpg')"
 					data-event-until="2026-11-18"
 				>
+					<button
+						type="button"
+						class="event-hit"
+						data-event-open
+						data-poster="/event-zhivoe-kino.jpg"
+						data-poster-alt="живое кино: роом третья мещанская"
+						data-caption-ref="event-zhivoe-kino-caption"
+						aria-label="живое кино: роом третья мещанская"
+					></button>
 					<span class="event-title-line"><span class="event-date">17.11 20:00</span> - живое кино: роом «третья мещанская»</span>
+					<span class="event-arrow" aria-hidden="true">→</span>
 					<span class="event-meta">800 рублей</span>
 				</div>
 				<div
@@ -186,6 +196,22 @@ import Layout from '../layouts/Layout.astro';
 					<span class="event-title-line"><span class="event-date">30.11 20:00</span> - аналитический киноклуб: годар «мужское и женское»</span>
 					<span class="event-meta">500 рублей</span>
 				</div>
+				<template id="event-zhivoe-kino-caption">
+					<p>немое кино с живой музыкой</p>
+					<p>
+						смотрим фильм абрама роома «третья мещанская» (1927) — ироничная московская драма про любовь
+						втроем. сценарий виктора шкловского
+					</p>
+					<p>
+						в гости к супружеской паре приезжает на постой однополчанин мужа, когда муж уезжает в
+						командировку, жена влюбляется в гостя. на третьей мещанской возникает запутанный любовный
+						треугольник.
+					</p>
+					<p>музыку играют оля котрелева и федя фокин</p>
+					<p>17 ноября</p>
+					<p>20:00</p>
+					<p>800 рублей</p>
+				</template>
 				<template id="event-konnakol-caption">
 					<p>практикум с барабанщицей олей желябиной</p>
 					<p>
